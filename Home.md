@@ -1,4 +1,4 @@
-# Welcome to the MyApplication wiki!
+## Welcome to the MyApplication wiki!
 
 ## Week 1
 _17 Nov - 23 Nov_
