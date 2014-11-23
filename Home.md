@@ -1,0 +1,16 @@
+# Welcome to the MyApplication wiki!
+
+## Week 1
+_17 Nov - 23 Nov_
+- get to know, share motivation, talk about the project with my mentor,
+- instal local GitHub, Git Shell and Eclipse,
+- create LITG and TEST repositories on Github,
+- make the first commits to the GitHub repositories,
+- learn data types and how to make comments, declarations, assignments, operations on variables and how to use "if" and "switch" instructions,
+- do some practice using Eclipse and Git Shell,
+- describe project details,
+- make a learning plan for the next week.
+
+## Week 2
+_24 Nov - 1 Dec_
+- learn more about basic Java: if/switch/loops/methods.
