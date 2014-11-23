@@ -4,7 +4,7 @@
 _17 Nov - 23 Nov_
 - get to know, share motivation, talk about the project with my mentor,
 - instal local GitHub, Git Shell and Eclipse,
-- create LITG and TEST repositories on Github,
+- create LITG, TEST and MyApplication repositories on Github,
 - make the first commits to the GitHub repositories,
 - learn data types and how to make comments, declarations, assignments, operations on variables and how to use "if" and "switch" instructions,
 - do some practice using Eclipse and Git Shell,
