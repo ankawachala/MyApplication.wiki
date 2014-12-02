@@ -14,3 +14,8 @@ _17 Nov - 23 Nov_
 ## Week 2
 _24 Nov - 1 Dec_
 - learn more about basic Java: if/switch/loops/methods.
+
+## Week 3-4
+_2 Dec - 21 Dec_
+- learn more about methods,
+- take the test prepared by my mentor.
