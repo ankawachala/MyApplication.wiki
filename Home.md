@@ -17,5 +17,5 @@ _24 Nov - 1 Dec_
 
 ## Week 3-4
 _2 Dec - 21 Dec_
-- learn more about methods,
+- learn more about methods and tables in Java,
 - take the test prepared by my mentor.
