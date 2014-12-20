@@ -16,6 +16,10 @@ _24 Nov - 1 Dec_
 - learn more about basic Java: if/switch/loops/methods.
 
 ## Week 3-4
-_2 Dec - 21 Dec_
-- learn more about methods and tables in Java,
-- take the test prepared by my mentor.
+_2 Dec - 4 Jan_
+- learn more about methods and arrays in Java,
+- take the test prepared by my mentor,
+- create my first simple interactive applications,
+- learn about overloading methods and constructors,
+- start my LITG application.
+
