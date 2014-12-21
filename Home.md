@@ -21,5 +21,9 @@ _2 Dec - 4 Jan_
 - take the test prepared by my mentor,
 - create my first simple interactive applications,
 - learn about overloading methods and constructors,
-- start my LITG application.
+- start my LITG application,
+- learn about useful data structures like ArrayList, LinkedList, Hashmap,
+- learn how to connect Java and SQL language,
+- use ArrayList in my application.
+
 
