@@ -23,7 +23,10 @@ _2 Dec - 4 Jan_
 - learn about overloading methods and constructors,
 - start my LITG application,
 - learn about useful data structures like ArrayList, LinkedList, Hashmap,
+- use ArrayList and HashMap in my application.
+
+## Week 6-10
+_5 Jan - 8 feb_
+- learn how to create graphic side of my application using Swing components,
 - learn how to connect Java and SQL language,
-- use ArrayList in my application.
-
-
+- create graphical user interfaces for my applications.
